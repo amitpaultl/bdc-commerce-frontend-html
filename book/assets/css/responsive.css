@@ -1,0 +1,86 @@
+@media (max-width: 1860.98px) {
+
+
+ }
+
+ @media (max-width: 1399.98px) {
+
+    .swiper-button-next, .swiper-button-prev {
+        width: 134px;
+    }
+
+    .polygon-icon-1, .polygon-icon-circle, .polygon-icon-3, .polygon-icon-4, .polygon-icon-circle-2, .polygon-img-5, .polygon-circle-img-3, .polygon-img-6, .polygon-6-img-about, .polygon-circle-img-4, .polygon-7-img-about{
+        display: none;
+    }
+
+ }
+
+ @media (max-width: 1199.98px) {
+
+    .swiper-button-next, .swiper-button-prev {
+        width: 108px;
+    }
+
+    .bdf-fs-90 {
+        font-size: 55px;
+        line-height: 60px;
+    }
+
+    .bdf-fs-60 {
+        font-size: 32px;
+    }
+
+    .bdf-banner-area {
+        padding-top: 130px;
+    }
+
+    .section-pt-90{
+        padding-top: 35px;
+    }
+    .section-pb-90{
+        padding-bottom: 35px;
+    }
+    .section-pt-180{
+        padding-top: 70px;
+    }
+    .section-pb-180{
+        padding-bottom: 70px;
+    }
+ }
+ 
+
+ @media (max-width: 991.98px) {
+    .swiper-button-next, .swiper-button-prev {
+        display: none;
+    }
+
+    .swiper-pagination.swiper-pagination-bullets.swiper-pagination-horizontal {
+        display: block;
+    }
+ }
+
+ @media (max-width: 767.98px) {
+    .single-readers-slider-bdf {
+        flex-direction: column;
+    }
+
+    .swiper-slide.single-readers-slider-bdf.swiper-slide-prev {
+        flex-direction: column;
+    }
+
+    .bdf-readers-main-slider.swiper.swiper-initialized.swiper-horizontal.swiper-backface-hidden {
+        padding-bottom: 25px;
+    }
+    
+    .swiper-pagination.swiper-pagination-bullets.swiper-pagination-horizontal {
+        bottom: -6px;
+    }
+ }
+
+
+
+
+
+/* --------------------------
+landing page css end 
+---------------------------*/
